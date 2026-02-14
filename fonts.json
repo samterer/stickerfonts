@@ -1,0 +1,106 @@
+{
+  "fonts": [
+    {
+      "Name": "Font 000001",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000001.ttf",
+      "UniqueID": "000001",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000002",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000002.ttf",
+      "UniqueID": "000002",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000003",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000003.ttf",
+      "UniqueID": "000003",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000004",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000004.ttf",
+      "UniqueID": "000004",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000005",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000005.ttf",
+      "UniqueID": "000005",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000006",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000006.ttf",
+      "UniqueID": "000006",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000007",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000007.ttf",
+      "UniqueID": "000007",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000008",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000008.ttf",
+      "UniqueID": "000008",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000009",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000009.ttf",
+      "UniqueID": "000009",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000010",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000010.ttf",
+      "UniqueID": "000010",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000011",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000011.ttf",
+      "UniqueID": "000011",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000012",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000012.ttf",
+      "UniqueID": "000012",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000013",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000013.ttf",
+      "UniqueID": "000013",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000014",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000014.ttf",
+      "UniqueID": "000014",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000015",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000015.ttf",
+      "UniqueID": "000015",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000016",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000016.ttf",
+      "UniqueID": "000016",
+      "Status": "active"
+    },
+    {
+      "Name": "Font 000017",
+      "Url": "https://raw.githubusercontent.com/samterer/stickerfonts/refs/heads/main/fonts/000017.ttf",
+      "UniqueID": "000017",
+      "Status": "active"
+    }
+  ]
+}
